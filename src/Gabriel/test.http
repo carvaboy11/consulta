@@ -1,0 +1,46 @@
+### Cadastrar paciente
+POST http://localhost:5000/api/paciente/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "Lucas Silva",
+  "cpf": "22233344455",
+  "telefone": "11988887777",
+  "dataNascimento": "1985-05-20T00:00:00Z"
+}
+
+### Listar pacientes
+GET http://localhost:5000/api/paciente/listar
+
+### Cadastrar medico
+POST http://localhost:5000/api/medico/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "Dra. Marina",
+  "crm": "CRM54321",
+  "especialidade": "Dermatologia"
+}
+
+### Listar medicos
+GET http://localhost:5000/api/medico/listar
+
+### Agendar consulta
+POST http://localhost:5000/api/consulta/cadastrar
+Content-Type: application/json
+
+{
+  "cpfPaciente": "22233344455",
+  "crmMedico": "CRM54321",
+  "data": "2025-10-10T14:30:00Z",
+  "valor": 150.00
+}
+
+### Listar consultas
+GET http://localhost:5000/api/consulta/listar
+
+### Buscar consultas por CPF
+GET http://localhost:5000/api/consulta/buscar/22233344455
+
+### Pagar consulta
+PUT http://localhost:5000/api/consulta/pagar/1
